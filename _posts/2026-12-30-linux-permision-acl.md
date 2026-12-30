@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Debianの権限とACL"
-date: 2026-12-30 22:00:00 +0900
+date: 2026-12-30 18:00:00 +0900
 last_modified_at: 2026-12-30
 description: わかっているようで実は理解していないLinuxの権限とACLについて整理しました
 img: 2026/2026-12-30-1.png # Add image post (optional)
