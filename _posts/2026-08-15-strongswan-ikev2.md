@@ -84,6 +84,8 @@ connections {
     ikev2cert {
         # IKEのバージョン
         version = 2
+        # PDP(DPD要求に応答がなければ IKE_SAを切断)
+        dpd_delay = 30s
         # Phase1
         # 暗号化方式 (- Integrity) (- PRF ) (- DHグループ)
         # AES-GCMの時は暗号化とIntegrityが一体なので、Integrity部分は書かない
